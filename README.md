@@ -1,4 +1,2 @@
-
-
-⏱️ Smart Focus Timer
-
+Project: MINDCRAFT 4YEAR
+Status: Under Development
